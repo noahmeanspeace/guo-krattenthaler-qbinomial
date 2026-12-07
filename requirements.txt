@@ -1,0 +1,4 @@
+# Core exact arithmetic scripts (`verify.py`, `boundary_check.py`, `exact_cells.py`, `family_check.py`)
+# use Python 3.9+ standard library only.
+# `uniform.py` uses NumPy directed float64 rounding:
+numpy
